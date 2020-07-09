@@ -1,6 +1,6 @@
-- Home
-- Dependencies
-- Installation
-- Mail configurations
-- Cron configurations
-- Automator tag
+- [Home](https://github.com/Iguannaweb/backupmail/wiki)
+- [Dependencies](#)
+- [Installation](#)
+- [Mail configurations](#)
+- [Cron configurations](#)
+- [Automator tag](#)
