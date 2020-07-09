@@ -1,0 +1,6 @@
+- Home
+- Dependencies
+- Installation
+- Mail configurations
+- Cron configurations
+- Automator tag
